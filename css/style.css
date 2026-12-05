@@ -280,3 +280,44 @@ section.blk{padding:80px 0}
  .ranking_inner span.rank{font-size:1.4rem}
 }
 .ct_list.one{grid-template-columns:1fr;max-width:420px}
+
+/* emphasis: biggest results first */
+.ranking_inner tr.top th{font-size:2rem}
+.ranking_inner tr.top td{padding:26px 8px}
+.ranking_inner td .txt.xl{font-size:5rem;line-height:1.1;letter-spacing:.02em}
+.ranking_inner td .xl.en{font-size:5.6rem;line-height:1}
+.ranking_inner tr.gold th,.ranking_inner tr.gold td{background:linear-gradient(90deg,rgba(255,236,170,.55),rgba(255,248,222,.35))}
+.ranking_inner tr.top:not(.gold) th,.ranking_inner tr.top:not(.gold) td{background:rgba(47,125,225,.12)}
+.ranking_inner tr+tr th,.ranking_inner tr+tr td{border-top:1px solid rgba(8,8,8,.12)}
+.ranking_inner table th[colspan]{letter-spacing:.12em;color:var(--main);font-family:"Roboto Condensed",sans-serif;font-size:2rem;padding:28px 8px}
+@media(max-width:768px){
+ .ranking_inner td .txt.xl{font-size:3.6rem}.ranking_inner td .xl.en{font-size:4rem}
+ .ranking_inner tr.top th{font-size:1.7rem}
+}
+
+.ranking_inner th{word-break:keep-all;overflow-wrap:anywhere;line-height:1.5}
+.ranking_inner tr:not(:first-child) th:first-child{width:32%}
+.ranking_inner td .txt,.ranking_inner td .xl,.ranking_inner td .rank{white-space:nowrap}
+.ranking_inner td .rank{display:inline-block}
+@media(max-width:1100px){
+ .ranking_inner td .txt.xl{font-size:3.8rem}.ranking_inner td .xl.en{font-size:4.4rem}
+ .ranking_inner tr.top th{font-size:1.6rem}.ranking_inner th{font-size:1.5rem;padding:22px 6px}
+ .ranking_inner td .txt{font-size:2rem}
+}
+@media(max-width:768px){
+ .ranking_inner td .txt.xl{font-size:3.4rem}.ranking_inner td .xl.en{font-size:3.8rem}
+ .ranking_inner th{font-size:1.4rem}
+}
+
+.ranking_inner th{overflow-wrap:normal;word-break:keep-all}
+.ranking_inner tr:not(:first-child) th:first-child{width:36%;padding-left:4px;padding-right:4px}
+@media(max-width:1100px){.ranking_inner th{font-size:1.4rem}.ranking_inner tr.top th{font-size:1.5rem}}
+
+@media(max-width:560px){
+ .ranking_inner table{table-layout:fixed}
+ .ranking_inner td .txt,.ranking_inner td .txt.xl{white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+ .ranking_inner td .txt.xl{font-size:2.8rem}.ranking_inner td .txt{font-size:1.7rem}
+ .ranking_inner td .xl.en{font-size:3.2rem}
+ .ranking_inner span.position{font-size:.9rem;overflow-wrap:anywhere}
+ .ranking_inner td{padding-left:4px;padding-right:4px}
+}
