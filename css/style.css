@@ -300,3 +300,15 @@ section.blk{padding:80px 0}
  html:not([lang=ja]) .ranking_inner td .v:not(.en),html:not([lang=ja]) .ranking_inner tr:nth-child(2) td .v:not(.en){font-size:1rem}
  .ranking_inner td .v{font-size:2rem}
 }
+/* closer to reference RANKING: label left / value right, taller panels */
+.ranking_inner table{min-height:100%}
+.ranking_inner th[colspan]{text-align:center}
+.ranking_inner th:not([colspan]){text-align:left;width:42%;padding-left:6%;padding-right:0}
+.ranking_inner td{padding:30px 2px}
+.ranking_inner td.blank{padding:0;height:20px}
+.ranking_inner li{border-bottom:3px solid rgba(255,255,255,.85)}
+@media(max-width:768px){
+ .ranking_inner th:not([colspan]){width:44%;padding-left:4%}
+ .ranking_inner td{padding:20px 2px}
+ .ranking_inner td.blank{height:10px}
+}
