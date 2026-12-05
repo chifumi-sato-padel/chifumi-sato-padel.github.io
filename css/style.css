@@ -262,3 +262,22 @@ section.blk{padding:80px 0}
 .sponsor_list img{max-height:84px;width:auto;max-width:100%;object-fit:contain}
 @media(max-width:1024px){.sponsor_list{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.sponsor_list{gap:12px}.sponsor_list li a{height:100px;padding:12px}.sponsor_list img{max-height:64px}}
+
+/* career highlights */
+.ch_sec{padding:30px 0 20px}
+.ch_sec .heading2{margin-top:60px}
+.ch_grid{width:min(1000px,100% - 48px);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ch_tile{background:#fff;border:1px solid #d6d9de;border-top:5px solid var(--main);padding:28px 22px;display:flex;flex-direction:column;gap:6px;text-align:center;justify-content:center}
+.ch_tile.big{grid-column:1/-1;background:var(--main);color:#fff;border-color:var(--main);padding:44px 22px}
+.ch_tile.big .ch_v{font-size:clamp(7rem,16vw,13rem);line-height:1}
+.ch_tile.gold{border-top-color:#e0a920;background:#fffaf0}
+.ch_l{font-family:"Roboto Condensed",sans-serif;font-weight:700;letter-spacing:.08em;font-size:1.5rem;color:var(--main)}
+.ch_tile.big .ch_l,.ch_tile.big .ch_s{color:#fff}
+.ch_tile.big .ch_l{font-size:2rem}
+.ch_v{font-size:clamp(3.4rem,6vw,5.2rem);line-height:1.1;font-weight:700;color:#17315f}
+.ch_tile.big .ch_v{color:#fff}
+.ch_tile.gold .ch_v{color:#b87b00}
+.ch_s{font-size:1.35rem;color:var(--mute);line-height:1.6}
+.ct_list.one{grid-template-columns:1fr;max-width:420px}
+@media(max-width:1024px){.ch_grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ch_grid{grid-template-columns:1fr;gap:12px}.ch_tile{padding:22px 16px}.ch_tile.big{padding:32px 16px}}

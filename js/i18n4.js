@@ -1,0 +1,31 @@
+(function(){
+const a={
+ja:{ch_t:"CAREER HIGHLIGHTS",ch_s:"キャリアハイライト",
+ch1:"世界ランキング(FIP)",ch1v:"164位",ch1s:"2026年 自己最高位 ・ 192ポイント",
+ch2:"アジア競技大会 2026",ch2v:"ベスト8",ch2s:"パデル日本代表（愛知・名古屋）",
+ch3:"FIP ASIA PADEL CUP 2025",ch3v:"優勝",ch3s:"アジアカップ チャンピオン（日本代表・カタール）",
+ch4:"FIP BRONZE サムイ 2026",ch4v:"準優勝",ch4s:"FIPツアー決勝進出は日本人女子史上2人目",
+ch5:"FIP パンガン 2026",ch5v:"ベスト4",ch5s:"FIPツアー 準決勝進出",
+ch6:"2025 優勝",ch6v:"2冠",ch6s:"Dewa Open（ジャカルタ）・Hong Kong Challenger II（MIX Pro）",
+r1b:"FIP パンガン大会",r1bk:"ベスト4",
+ct_igtitle:"Instagram DM"},
+en:{ch_t:"CAREER HIGHLIGHTS",ch_s:"Career highlights",
+ch1:"World ranking (FIP)",ch1v:"No. 164",ch1s:"Career-high in 2026 · 192 points",
+ch2:"Asian Games 2026",ch2v:"Quarter-final",ch2s:"Team Japan (Aichi-Nagoya)",
+ch3:"FIP ASIA PADEL CUP 2025",ch3v:"Champion",ch3s:"Asian Cup winner with Team Japan (Qatar)",
+ch4:"FIP BRONZE Samui 2026",ch4v:"Runner-up",ch4s:"Only the second Japanese woman to reach a FIP Tour final",
+ch5:"FIP Phangan 2026",ch5v:"Semi-final",ch5s:"FIP Tour semi-finalist",
+ch6:"2025 titles",ch6v:"2 titles",ch6s:"Dewa Open (Jakarta) · Hong Kong Challenger II (MIX Pro)",
+r1b:"FIP Phangan",r1bk:"Semi-final",
+ct_igtitle:"Instagram DM"},
+es:{ch_t:"CAREER HIGHLIGHTS",ch_s:"Logros destacados",
+ch1:"Ranking mundial (FIP)",ch1v:"N.º 164",ch1s:"Mejor posición en 2026 · 192 puntos",
+ch2:"Juegos Asiáticos 2026",ch2v:"Cuartos de final",ch2s:"Selección de Japón (Aichi-Nagoya)",
+ch3:"FIP ASIA PADEL CUP 2025",ch3v:"Campeona",ch3s:"Campeona de la Copa Asiática con Japón (Catar)",
+ch4:"FIP BRONZE Samui 2026",ch4v:"Subcampeona",ch4s:"Solo la segunda japonesa en llegar a una final del FIP Tour",
+ch5:"FIP Phangan 2026",ch5v:"Semifinal",ch5s:"Semifinalista del FIP Tour",
+ch6:"Títulos 2025",ch6v:"2 títulos",ch6s:"Dewa Open (Yakarta) · Hong Kong Challenger II (MIX Pro)",
+r1b:"FIP Phangan",r1bk:"Semifinal",
+ct_igtitle:"Instagram DM"}};
+for(const l in a)Object.assign(T[l],a[l]);
+})();
