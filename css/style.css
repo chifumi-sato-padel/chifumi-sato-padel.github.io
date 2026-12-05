@@ -30,7 +30,7 @@ html[lang=en] .jp-only{display:none}
 /* overlay nav */
 .gnav{position:fixed;inset:0;background:var(--main);color:#fff;opacity:0;visibility:hidden;transition:.4s;z-index:110;overflow-y:auto;padding:calc(var(--hh) + 10px) 0 40px}
 .open .gnav{opacity:1;visibility:visible}
-.gnav_wrap{width:min(1000px,90%);margin:0 auto;display:grid;grid-template-columns:1fr 340px;gap:20px 60px;align-items:start}
+.gnav_wrap{width:min(1000px,90%);margin:0 auto;display:grid;grid-template-columns:1fr;gap:20px;align-items:start}
 .gnav_menu li{margin:26px 0 0 0;opacity:0;transform:translateY(14px);transition:.5s}
 .open .gnav_menu li{opacity:1;transform:none}
 .open .gnav_menu li:nth-child(2){transition-delay:.08s}.open .gnav_menu li:nth-child(3){transition-delay:.16s}.open .gnav_menu li:nth-child(4){transition-delay:.24s}.open .gnav_menu li:nth-child(5){transition-delay:.32s}
@@ -202,7 +202,7 @@ section.blk{padding:80px 0}
  .cards{grid-template-columns:repeat(2,1fr)}
  .info{grid-template-columns:repeat(2,1fr)}
  .plans{gap:14px}.price{font-size:4.2rem}
- .gnav_wrap{grid-template-columns:1fr 260px;gap:20px 30px}.gnav_menu .en{font-size:3rem}
+ .gnav_wrap{grid-template-columns:1fr;gap:20px}.gnav_menu .en{font-size:3rem}
 }
 /* ===== mobile ===== */
 @media(max-width:768px){

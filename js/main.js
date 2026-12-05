@@ -19,7 +19,7 @@ hd.innerHTML=`
 <nav class="gnav"><div class="gnav_wrap">
 <ul class="gnav_menu">${NAV.map(n=>`<li><a href="${n[0]}"><span class="en">${n[1]}</span><span class="jp" data-i="${n[2]}"></span></a></li>`).join("")}</ul>
 <ul class="gnav_sns"><li><a href="${IG}" target="_blank" rel="noopener" aria-label="Instagram">${igSvg}</a></li></ul>
-<a class="gnav_banner" href="support.html"><img src="img/samui2.jpg" alt="Support Project" style="aspect-ratio:4/3;object-fit:cover;object-position:50% 30%"></a>
+
 </div></nav>`;
 document.body.prepend(hd);
 const menu=hd.querySelector(".menu");
