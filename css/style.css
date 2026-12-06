@@ -258,7 +258,7 @@ section.blk{padding:80px 0}
 .rank_section{padding:0 0 20px}
 .heading2.v{position:relative;margin:60px 0 0;padding-bottom:100px;font-size:3rem}
 .heading2.v::after{content:"";display:block;position:absolute;bottom:0;left:50%;width:1px;height:80px;margin:0;background:#080808}
-.ranking_inner{background:url(../img/samui2.jpg) 50% 30%/cover no-repeat;padding:60px 0;margin-top:-30px}
+.ranking_inner{background:url(../img/hk.jpg) 50% 45%/cover no-repeat;padding:60px 0;margin-top:-30px}
 .ranking_inner ul{display:flex;flex-wrap:nowrap;max-width:1000px;margin:0 auto;padding:0 10px}
 .ranking_inner li{flex:1;min-width:0;color:#fff;background:rgba(0,0,0,.6);margin:0 5px}
 .ranking_inner table{width:100%;table-layout:fixed;text-align:center;border-collapse:collapse}
@@ -275,7 +275,7 @@ section.blk{padding:80px 0}
 @media(max-width:768px){
  .heading2.v{margin:40px 0 0;padding-bottom:60px;font-size:2.5rem}
  .heading2.v::after{height:50px}
- .ranking_inner{padding:30px 0;background-position:50% 30%}
+ .ranking_inner{padding:30px 0;background-position:50% 45%}
  .ranking_inner ul{padding:0 6px}.ranking_inner li{margin:0 3px}
  .ranking_inner th{padding:22px 2px;font-size:1.3rem}
  .ranking_inner tr:first-child th{padding:22px 2px 14px}
