@@ -239,7 +239,7 @@ section.blk{padding:80px 0}
 
 /* support first view: plain photo */
 .sp_kv{position:relative;height:min(70vh,560px);min-height:360px;overflow:hidden;background:#0a1a33}
-.sp_kv_img{position:absolute;inset:0;background:url(../img/asiangames.jpg) 50% 22%/cover;animation:zoomUp 12s linear both}
+.sp_kv_img{position:absolute;inset:0;background:url(../img/asiancup.jpg) 50% 45%/cover;animation:zoomUp 12s linear both}
 .sp_kv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,45,.2),rgba(8,20,45,.55))}
 .sp_kv_text{position:absolute;z-index:2;left:10%;bottom:14%;color:#fff;right:6%}
 .sp_kv_text h1{font-size:clamp(3.6rem,8vw,7rem);line-height:1.05;font-weight:700}
